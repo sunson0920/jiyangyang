@@ -1,7 +1,7 @@
 /* ====== CONFIG: edit chain / ca / ticker / socials here ====== */
 const CONFIG={
   chain:"bsc",                 // "bsc" | "eth" | "base" | "sol"
-  ca:"0xcomingsoon",
+  ca:"0xd4df8a0ef60772d15e3277d2a9e8eb93320fafa3",
   ticker:"$吉羊羊",
   socials:{ x:"https://x.com/JIYangYang_BSC", telegram:"", website:"" },
   starPost:"https://x.com/JIYangYang_BSC/status/2131703894254498043",
