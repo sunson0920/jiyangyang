@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>吉羊羊 ($吉羊羊) · 2027，一只不一样的羊</title>
+<meta name="description" content="吉羊羊 — 生肖十二载，文化再新生。2027，一只不一样的羊。">
+<meta property="og:title" content="吉羊羊 · 2027，一只不一样的羊"><meta property="og:image" content="banner.webp"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=ZCOOL+XiaoWei&family=Cinzel:wght@700;900&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div id="floaters"></div></div>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="logo-sm.png" alt=""><span>吉羊羊</span></a>
+  <nav><a href="#wheel">生肖</a><a href="#story">故事</a><a href="#gallery">画廊</a><a href="#play">玩</a><a href="#tokenomics">代币</a><a href="#buy">购买</a></nav>
+  <a class="btn gold sm js-buy" target="_blank" rel="noopener">BUY <span class="js-ticker"></span></a>
+</header>
+
+<main id="top">
+<!-- HERO: zodiac wheel -->
+<section class="hero">
+  <div class="hero-copy">
+    <div class="year-chip"><b>2027</b> 丁未 · 羊年</div>
+    <h1><span class="hook">一只不一样的羊</span><span class="name">吉羊羊</span></h1>
+    <p class="lead">生肖十二载，文化再新生。<br>东方祥瑞 × MEME 语言 × 社区力量 — the smuggest ram on <span class="js-chain"></span> is here to lead the herd into 2027.</p>
+    <div class="ca-box"><span class="ca-label">CA</span><code class="js-ca"></code><button class="copy js-copy">复制</button></div>
+    <div class="cta"><a class="btn gold js-buy" target="_blank" rel="noopener">立即购买 Buy</a><a class="btn ghost js-chart" target="_blank" rel="noopener">K线 Chart</a><a class="btn ghost js-x" target="_blank" rel="noopener">𝕏 Follow</a></div>
+  </div>
+  <div class="wheel-wrap" id="wheel">
+    <div class="ring r-outer"><div class="ring-spin" id="zodiacRing"></div></div>
+    <div class="ring r-mid"></div>
+    <div class="hero-logo"><img src="logo.webp" alt="吉羊羊 mascot"></div>
+    <div class="pointer">▼</div>
+  </div>
+</section>
+
+<div class="marquee"><div class="track" id="marquee"></div></div>
+
+<section class="banner-band"><img src="banner.webp" alt="吉羊羊 banner"></section>
+
+<!-- TILE ASSEMBLE -->
+<section class="assemble" id="assemble">
+  <div class="assemble-sticky">
+    <div class="assemble-text">
+      <p class="kicker">十二生肖 · 归位</p>
+      <h2>碎片归位，<br><em>吉羊</em>降临</h2>
+      <p>Scroll to call the herd home. Every holder is one tile of the ram.</p>
+      <div class="meter"><i id="assembleBar"></i></div>
+    </div>
+    <div class="tiles" id="tiles"></div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <p class="kicker center">THE LEGEND · 传说</p>
+  <h2 class="center">一只羊的<span class="gold-t">新纪元</span></h2>
+  <div class="chapters">
+    <article class="chap"><div class="num">壹</div><h3>生肖十二载</h3><p>Every twelve years the wheel turns back to 羊 — the zodiac's symbol of 吉祥, gentleness, toughness and life. In 2027 (丁未年) it comes round again, and this time it brought a meme with it.</p></article>
+    <article class="chap"><div class="num">贰</div><h3>文化再新生</h3><p>源于东方祥瑞，生于时代浪潮。以生肖为文化，以 MEME 为语言，以社区为力量。Tradition meets the future; creativity walks with kindness.</p></article>
+    <article class="chap"><div class="num">叁</div><h3>志在星海</h3><p>“不止于一只羊，不止于一个生肖，更不止于眼前的世界。让东方文化跨越山海，让吉羊羊走向世界。”</p><a class="link js-starpost" target="_blank" rel="noopener">读 星辰大海 原帖 →</a></article>
+  </div>
+  <div class="persona">
+    <img src="g3.webp" alt="吉羊羊 sage" loading="lazy">
+    <div>
+      <p class="kicker">PERSONALITY · 羊设</p>
+      <h3>傲娇 · 嘴贫 · 心很稳</h3>
+      <p class="muted">Half-lidded eyes, one eyebrow up, always one joke ahead. Straight from the 吉羊羊 diaries:</p>
+      <ul class="quotes">
+        <li><b>掐指一算</b>“今天星期四。明天星期五。天机不可再泄露了。”</li>
+        <li><b>冷钱包</b>“钱包冻住了，取不出来。”— 拿起锤子 🧊🔨</li>
+        <li><b>白皮书</b>缓缓展开一卷宣纸：“不够白吗？”</li>
+        <li><b>熊市</b>“别人研究熊市，吉羊羊研究浪花。本羊只是来冲浪的。”</li>
+        <li><b>FOMC</b>“不管鹰派还是鸽派，来了都是喝茶派。”</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <p class="kicker center">GALLERY · 吉羊画卷</p>
+  <h2 class="center">羊年，<span class="gold-t">处处是羊</span></h2>
+  <div class="bento">
+    <figure class="b1"><img src="g1.webp" alt="" loading="lazy"><figcaption>志在星海 · To the sea of stars</figcaption></figure>
+    <figure class="b2"><img src="g2.webp" alt="" loading="lazy"><figcaption>爆竹一响 · Light the fuse</figcaption></figure>
+    <figure class="b3"><img src="g6.webp" alt="" loading="lazy"><figcaption>领着羊群 · Leading the herd</figcaption></figure>
+    <figure class="b4"><img src="g4.webp" alt="" loading="lazy"><figcaption>本羊冲浪 · Surfing the chart</figcaption></figure>
+    <figure class="b5"><img src="g5.webp" alt="" loading="lazy"><figcaption>喝茶派 · Tea through the storm</figcaption></figure>
+  </div>
+</section>
+
+<!-- PLAY -->
+<section class="play" id="play">
+  <p class="kicker center">PLAY · 羊来了</p>
+  <h2 class="center">两个<span class="gold-t">羊</span>游戏</h2>
+  <div class="games">
+    <div class="game">
+      <h3>🎡 转生肖 Spin the Zodiac</h3>
+      <p class="muted">Twelve animals. One wheel. Guess where it lands.</p>
+      <div class="spin-wheel"><div class="sw" id="sw"></div><div class="sw-pin">▼</div><img src="logo-sm.png" alt=""></div>
+      <button class="btn gold" id="spinBtn">SPIN 转!</button>
+      <p class="result" id="spinRes">&nbsp;</p>
+    </div>
+    <div class="game">
+      <h3>🐏 羊角顶熊 Headbutt the Bears</h3>
+      <p class="muted">Bears pop up. Ram them before they dump. 20 seconds.</p>
+      <div class="hud"><span>得分 <b id="score">0</b></span><span>时间 <b id="time">20</b></span><span>最佳 <b id="best">0</b></span></div>
+      <div class="field" id="field"></div>
+      <button class="btn gold" id="gameBtn">START 开顶!</button>
+    </div>
+  </div>
+</section>
+
+<!-- TOKENOMICS -->
+<section class="tokenomics" id="tokenomics">
+  <p class="kicker center">TOKENOMICS · 代币机制</p>
+  <h2 class="center">吉数<span class="gold-t">定乾坤</span></h2>
+  <div class="tk-grid">
+    <div class="tk-card big"><span>总供应 Supply</span><b>1,000,000,000</b><small>1B <span class="js-ticker"></span> · fully circulating</small></div>
+    <div class="tk-card big"><span>买 / 卖税 Tax</span><b>1% / 1%</b><small>every trade feeds the herd</small></div>
+    <div class="donut-card">
+      <div class="donut"><div class="donut-hole"><b>1%</b><span>tax split</span></div></div>
+      <ul class="legend">
+        <li><i style="background:#F3BA2F"></i><b>0.6%</b> 持币分红 · dividends to holders of 500K+</li>
+        <li><i style="background:#E8352E"></i><b>0.2%</b> 回购销毁 · buyback & burn</li>
+        <li><i style="background:#fff3d6"></i><b>0.2%</b> 基金会 · foundation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- BUY -->
+<section class="buy" id="buy">
+  <p class="kicker center">HOW TO BUY · 上车</p>
+  <h2 class="center">四步<span class="gold-t">上车</span></h2>
+  <ol class="steps">
+    <li><span>01</span><h4>钱包 Wallet</h4><p>Install MetaMask, Trust Wallet or Binance Wallet and switch to <b class="js-chain"></b>.</p></li>
+    <li><span>02</span><h4>充值 Fund</h4><p>Get some <b class="js-native"></b> for the swap and gas.</p></li>
+    <li><span>03</span><h4>交换 Swap</h4><p>Open <b class="js-dexname"></b>, paste the CA and swap for <b class="js-ticker"></b>. Set slippage above the 1% tax.</p></li>
+    <li><span>04</span><h4>持有 Hold</h4><p>Hold 500K+ to share in the 0.6% dividends. 吉羊入怀，好运常在。</p></li>
+  </ol>
+  <div class="ca-box center-box"><span class="ca-label">CA</span><code class="js-ca"></code><button class="copy js-copy">复制</button></div>
+  <div class="cta center-cta"><a class="btn gold js-buy" target="_blank" rel="noopener">Buy on <span class="js-dexname"></span></a><a class="btn ghost js-explorer" target="_blank" rel="noopener">Explorer</a></div>
+</section>
+</main>
+
+<footer class="foot">
+  <img src="logo-sm.png" alt="">
+  <p class="foot-title">吉羊羊 · 2027，一只不一样的羊</p>
+  <div class="socials" id="socials"></div>
+  <p class="disc">$吉羊羊 is a meme coin with no intrinsic value or expectation of financial return. Not financial advice. DYOR.</p>
+</footer>
+<div class="toast" id="toast">已复制 Copied!</div>
+<script src="app.js"></script>
+</body></html>

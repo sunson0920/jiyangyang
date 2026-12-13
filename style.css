@@ -1,0 +1,126 @@
+:root{--bnb:#F3BA2F;--gold:#FFD35A;--deep:#B8860B;--red:#D7261E;--red2:#8E0E0B;--ink:#0B0806;--ink2:#17100b;--cream:#FFF3D6}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:Outfit,"ZCOOL XiaoWei",system-ui,sans-serif;overflow-x:hidden;line-height:1.55}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:"ZCOOL XiaoWei",Cinzel,serif;font-weight:400;line-height:1.1}
+h2{font-size:clamp(2.2rem,5.5vw,4.2rem);margin:.3em 0 .7em}
+.center{text-align:center}.muted{opacity:.75}
+.kicker{font-family:Cinzel,serif;letter-spacing:.35em;color:var(--bnb);font-size:.8rem;font-weight:700}
+.gold-t{background:linear-gradient(180deg,#fff6c8,#FFD35A 40%,#e09b12 70%,#ffd86b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #6b2a00)}
+section{position:relative;z-index:1;padding:110px 6vw}
+.sky{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(1200px 700px at 75% 20%,rgba(215,38,30,.22),transparent 60%),radial-gradient(900px 600px at 10% 90%,rgba(243,186,47,.12),transparent 60%),var(--ink)}
+.sky:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,211,90,.12) 1px,transparent 1.5px);background-size:28px 28px;mask:linear-gradient(#000,transparent 85%)}
+#floaters span{position:absolute;font-size:var(--s);opacity:.85;animation:drift var(--d) linear infinite;animation-delay:var(--dl);filter:drop-shadow(0 0 10px rgba(243,186,47,.5))}
+@keyframes drift{from{transform:translateY(110vh) rotate(0)}to{transform:translateY(-15vh) rotate(var(--r))}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 4vw;background:rgba(11,8,6,.72);backdrop-filter:blur(10px);border-bottom:1px solid rgba(243,186,47,.25)}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Ma Shan Zheng";font-size:1.7rem;color:var(--gold)}
+.brand img{width:42px;height:42px;border-radius:50%;border:2px solid var(--bnb)}
+.nav nav{display:flex;gap:26px;font-weight:600}.nav nav a:hover{color:var(--bnb)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:900;letter-spacing:.04em;border:2px solid var(--bnb);cursor:pointer;font-family:Outfit,"ZCOOL XiaoWei";font-size:1rem;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn.gold{background:linear-gradient(180deg,#ffe27a,#F3BA2F 55%,#d68f00);color:#1a0d00;box-shadow:0 6px 0 #7a4a00,0 10px 30px rgba(243,186,47,.4)}
+.btn.ghost{background:rgba(215,38,30,.15);color:var(--gold)}.btn.sm{padding:9px 18px;font-size:.9rem}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:4vw;padding-top:120px}
+.year-chip{display:inline-block;padding:8px 18px;border:1px solid var(--bnb);border-radius:999px;background:rgba(243,186,47,.1);color:var(--gold);font-weight:600}
+.year-chip b{color:#fff}
+.hero h1{margin:.35em 0 .3em}
+.hook{display:block;font-size:clamp(1.6rem,3.4vw,2.8rem);color:#fff;letter-spacing:.08em}
+.name{display:block;font-family:"Ma Shan Zheng",serif;font-size:clamp(5rem,13vw,11rem);line-height:1;background:linear-gradient(180deg,#fffbe0 0%,#FFD35A 35%,#F3BA2F 55%,#b8700a 80%,#ffe08a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 0 #7a1a0a) drop-shadow(0 0 30px rgba(243,186,47,.45))}
+.lead{font-size:1.15rem;max-width:560px;opacity:.9}
+.ca-box{display:inline-flex;align-items:center;gap:10px;margin:26px 0 22px;padding:8px 8px 8px 16px;border:2px dashed var(--bnb);border-radius:16px;background:rgba(0,0,0,.45);max-width:100%}
+.ca-label{font-weight:900;color:var(--red);background:var(--gold);padding:3px 9px;border-radius:8px;font-size:.8rem}
+.ca-box code{font-size:1.05rem;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.copy{background:var(--red);color:#fff;border:0;border-radius:10px;padding:9px 16px;font-weight:800;cursor:pointer;font-family:inherit}
+.copy:hover{background:#ff3b30}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.wheel-wrap{position:relative;aspect-ratio:1;width:min(560px,90vw);justify-self:center}
+.ring{position:absolute;border-radius:50%}
+.r-outer{inset:0;background:conic-gradient(from 0deg,#1b120a,#2a1a0c,#1b120a,#2a1a0c,#1b120a);border:3px solid var(--bnb);box-shadow:0 0 60px rgba(243,186,47,.35),inset 0 0 40px rgba(0,0,0,.8)}
+.ring-spin{position:absolute;inset:0;animation:spin 60s linear infinite}
+.ring-spin span{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px;display:grid;place-items:center;font-family:"Ma Shan Zheng";font-size:2.1rem;color:var(--gold);border-radius:50%}
+.ring-spin span.yang{background:radial-gradient(circle,#ff4a3d,#9b0f0a);color:#fff;box-shadow:0 0 24px #ff3b30;font-size:2.4rem}
+.r-mid{inset:15%;border:2px dashed rgba(243,186,47,.55);animation:spin 40s linear infinite reverse}
+.hero-logo{position:absolute;inset:21%;border-radius:50%;overflow:hidden;border:5px solid var(--bnb);box-shadow:0 0 0 8px var(--red2),0 0 80px rgba(255,59,48,.55);animation:bob 4s ease-in-out infinite}
+.pointer{position:absolute;top:-30px;left:50%;transform:translateX(-50%);color:var(--red);font-size:2rem;text-shadow:0 0 10px #ff3b30}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes bob{50%{transform:translateY(-10px) scale(1.02)}}
+.marquee{position:relative;z-index:2;background:linear-gradient(90deg,var(--red2),var(--red),var(--red2));border-block:3px solid var(--bnb);overflow:hidden;transform:rotate(-1.5deg);margin:0 -2vw}
+.track{display:flex;width:max-content;animation:mq 30s linear infinite;padding:14px 0}
+.track span{font-family:"Ma Shan Zheng";font-size:1.8rem;color:var(--gold);padding:0 26px;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+.banner-band{padding:80px 6vw 20px}
+.banner-band img{width:100%;max-width:1300px;margin:auto;border-radius:22px;border:3px solid var(--bnb);box-shadow:0 30px 80px rgba(215,38,30,.35)}
+.assemble{height:240vh;padding:0}
+.assemble-sticky{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw;padding:0 6vw}
+.assemble h2 em{font-style:normal;color:var(--red);text-shadow:0 0 25px rgba(255,59,48,.6)}
+.meter{height:12px;border-radius:99px;background:#2a1a0c;border:1px solid var(--bnb);overflow:hidden;max-width:380px;margin-top:20px}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--bnb))}
+.tiles{position:relative;width:min(480px,80vw);aspect-ratio:1;justify-self:center}
+.tiles div{position:absolute;width:calc(100%/6);height:calc(100%/6);background-image:url(logo.webp);background-size:600% 600%;border:1px solid rgba(11,8,6,.4);will-change:transform}
+.tiles.done{filter:drop-shadow(0 0 40px rgba(243,186,47,.6))}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.chap{position:relative;padding:34px 28px;border-radius:24px;background:linear-gradient(160deg,rgba(215,38,30,.25),rgba(23,16,11,.9) 60%);border:1px solid rgba(243,186,47,.4);transition:transform .3s}
+.chap:hover{transform:translateY(-8px) rotate(-.5deg)}
+.num{position:absolute;top:-26px;right:20px;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:var(--bnb);color:var(--red2);font-family:"Ma Shan Zheng";font-size:2rem;box-shadow:0 0 0 5px var(--ink),0 0 0 7px var(--bnb)}
+.chap h3{font-size:2rem;color:var(--gold);margin-bottom:12px}
+.link{display:inline-block;margin-top:14px;color:var(--bnb);font-weight:800}
+.persona{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center;margin-top:80px}
+.persona img{border-radius:28px;border:3px solid var(--bnb);transform:rotate(-3deg);box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.persona h3{font-size:2.6rem;margin:6px 0 10px}
+.quotes{list-style:none;margin-top:18px;display:grid;gap:12px}
+.quotes li{padding:14px 18px;border-radius:16px;background:rgba(243,186,47,.08);border-left:4px solid var(--red)}
+.quotes b{display:inline-block;margin-right:10px;padding:2px 10px;border-radius:8px;background:var(--bnb);color:#1a0d00;font-size:.85rem}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,300px);gap:18px;max-width:1300px;margin:auto}
+.bento figure{position:relative;overflow:hidden;border-radius:22px;border:2px solid rgba(243,186,47,.5)}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.bento figure:hover img{transform:scale(1.08)}
+.bento figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700;color:var(--gold)}
+.b1{grid-column:span 2;grid-row:span 2}.b2{grid-column:span 2}.b3{grid-row:span 1}.b4{}.b5{display:none}
+.games{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1200px;margin:auto}
+.game{text-align:center;padding:30px;border-radius:28px;background:linear-gradient(180deg,#1d130b,#120b06);border:2px solid var(--bnb);box-shadow:inset 0 0 60px rgba(215,38,30,.2)}
+.game h3{font-size:1.8rem;color:var(--gold)}
+.spin-wheel{position:relative;width:min(300px,70vw);aspect-ratio:1;margin:22px auto}
+.sw{position:absolute;inset:0;border-radius:50%;border:5px solid var(--bnb);transition:transform 4.2s cubic-bezier(.17,.67,.12,1)}
+.sw span{position:absolute;left:50%;top:50%;font-family:"Ma Shan Zheng";font-size:1.7rem;color:#fff;width:40px;height:40px;margin:-20px;text-align:center;line-height:40px}
+.sw-pin{position:absolute;top:-24px;left:50%;transform:translateX(-50%);color:var(--gold);font-size:1.8rem;z-index:2;text-shadow:0 2px 0 #000}
+.spin-wheel img{position:absolute;inset:36%;border-radius:50%;border:3px solid var(--bnb)}
+.result{min-height:3em;margin-top:14px;font-weight:700;color:var(--gold)}
+.hud{display:flex;justify-content:center;gap:22px;margin:16px 0;font-weight:700}.hud b{color:var(--bnb);font-size:1.3rem}
+.field{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:340px;margin:0 auto 20px}
+.hole{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 70%,#000 40%,#3a2410 75%,#6b4a1a);display:grid;place-items:center;font-size:2.6rem;cursor:pointer;user-select:none;overflow:hidden;border:2px solid rgba(243,186,47,.35)}
+.hole .bear{animation:pop .2s ease-out}.hole.hit{background:radial-gradient(circle,#ffde6b,#d7261e)}
+@keyframes pop{from{transform:translateY(60%)}}
+.tk-grid{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:22px;max-width:1250px;margin:auto}
+.tk-card,.donut-card{padding:32px;border-radius:26px;background:linear-gradient(160deg,#241608,#0f0905);border:2px solid var(--bnb)}
+.tk-card span{color:var(--bnb);font-weight:700;letter-spacing:.05em}
+.tk-card b{display:block;font-family:Cinzel,serif;font-size:clamp(1.8rem,3vw,2.6rem);margin:12px 0 6px;color:#fff}
+.tk-card small{opacity:.7}
+.donut-card{display:flex;gap:26px;align-items:center}
+.donut{flex:0 0 170px;height:170px;border-radius:50%;background:conic-gradient(#F3BA2F 0 60%,#E8352E 60% 80%,#fff3d6 80% 100%);display:grid;place-items:center;animation:spin 30s linear infinite}
+.donut-hole{width:62%;height:62%;border-radius:50%;background:var(--ink);display:grid;place-content:center;text-align:center;animation:spin 30s linear infinite reverse}
+.donut-hole b{font-size:2rem;color:var(--gold)}.donut-hole span{font-size:.75rem;opacity:.7}
+.legend{list-style:none;display:grid;gap:12px}.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:middle}.legend b{color:#fff;margin-right:6px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1250px;margin:auto}
+.steps li{position:relative;padding:30px 24px;border-radius:22px;background:rgba(215,38,30,.14);border:1px solid rgba(243,186,47,.45);transition:transform .25s,background .25s}
+.steps li:hover{transform:translateY(-6px);background:rgba(215,38,30,.28)}
+.steps span{font-family:Cinzel,serif;font-size:2.6rem;color:var(--bnb);opacity:.9}
+.steps h4{font-size:1.6rem;margin:6px 0 8px;color:#fff}
+.center-box{display:flex;width:max-content;max-width:100%;margin:46px auto 22px}.center-cta{justify-content:center}
+.foot{position:relative;z-index:1;text-align:center;padding:70px 6vw 50px;border-top:2px solid var(--bnb);background:linear-gradient(180deg,transparent,rgba(215,38,30,.18))}
+.foot img{width:80px;margin:0 auto 14px;border-radius:50%;border:3px solid var(--bnb)}
+.foot-title{font-family:"ZCOOL XiaoWei";font-size:1.6rem;color:var(--gold)}
+.socials{display:flex;justify-content:center;gap:12px;margin:20px 0}.socials a{padding:10px 20px;border-radius:999px;border:1px solid var(--bnb);font-weight:700}.socials a:hover{background:var(--bnb);color:#000}
+.disc{font-size:.8rem;opacity:.5;max-width:640px;margin:auto}
+.toast{position:fixed;bottom:30px;left:50%;transform:translate(-50%,120px);background:var(--bnb);color:#000;padding:12px 24px;border-radius:99px;font-weight:900;z-index:99;transition:transform .3s}.toast.on{transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+@media(max-width:980px){.hero{grid-template-columns:1fr;text-align:center;gap:50px}.lead{margin:auto}.cta{justify-content:center}
+.chapters,.games,.steps{grid-template-columns:1fr 1fr}.chapters .chap:last-child{grid-column:span 2}.tk-grid{grid-template-columns:1fr 1fr}.donut-card{grid-column:span 2}
+.persona{grid-template-columns:1fr}.persona img{max-width:360px;margin:auto}.nav nav{display:none}
+.assemble-sticky{grid-template-columns:1fr;text-align:center;align-content:center;gap:30px}.meter{margin:20px auto 0}
+.bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}.bento figure{grid-column:auto!important;grid-row:auto!important;aspect-ratio:1}.b1{grid-column:span 2!important}.b5{display:block}}
+@media(max-width:620px){section{padding:80px 5vw}.chapters,.games,.steps,.tk-grid{grid-template-columns:1fr}.chapters .chap:last-child,.donut-card{grid-column:auto}
+.donut-card{flex-direction:column}.ring-spin span{width:44px;height:44px;margin:-22px;font-size:1.5rem}.ring-spin span.yang{font-size:1.7rem}
+.ca-box code{font-size:.9rem}.brand span{font-size:1.4rem}.track span{font-size:1.4rem}.assemble-sticky h2{font-size:2.2rem}.tiles{width:72vw}.game{padding:22px 14px}}.donut{width:170px;height:170px;flex:0 0 auto}
+.marquee{max-width:104vw}
+html,body{overflow-x:hidden}
+@media(max-width:980px){.b5{grid-column:span 2!important;aspect-ratio:16/9!important}}
+.spin-wheel img{inset:auto;left:32%;top:32%;width:36%;height:36%;object-fit:cover}
